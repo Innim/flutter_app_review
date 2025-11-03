@@ -23,10 +23,10 @@ apply plugin: 'com.android.library'
 
 android {
     namespace "com.appleeducate.appreview"
-    compileSdkVersion 28
+    compileSdkVersion 36
 
     defaultConfig {
-        minSdkVersion 16
+        minSdkVersion 24
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
     lintOptions {
